@@ -330,16 +330,20 @@
 
   var TEXT_COLOR = '#41519D';
   var PLACEHOLDER_COLOR = 'rgba(65,81,157,0.38)';
-  var START_X = 138;
-  var PHONE_Y = 950;
-  var NAME_Y = 1030;
+  var START_X = 134;
+  var PHONE_Y = 966;
+  var NAME_Y = 1044;
   var FONT_SIZE = 34;
 
   // Covers the original envelope icon baked into the source photo with a
-  // person icon, since this row now holds the rep's name instead of an email.
-  var PERSON_ICON_CX = 80;
-  var PERSON_ICON_CY = 1030;
-  var PERSON_ICON_R = 23;
+  // person icon, since this row now holds the rep's name instead of an
+  // email. Measured directly from the source image: the envelope circle's
+  // true bounds are x:54-104, y:1019-1068 (center 79,1043.5, radius ~25) —
+  // the icon here must be drawn at that exact spot, not an approximation,
+  // or a sliver of the original circle shows through and reads as doubled.
+  var PERSON_ICON_CX = 79;
+  var PERSON_ICON_CY = 1043.5;
+  var PERSON_ICON_R = 27;
 
   var PERSON_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">' +
     '<circle cx="12" cy="12" r="12" fill="#41519D"/>' +
